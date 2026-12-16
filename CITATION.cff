@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this artifact or protocol, please cite it as below."
+title: "fp-fma-drift-c17: IEEE-754 Non-Associativity and FMA Contraction Drift Across Compilers (ZND-07)"
+version: "1.1.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/merun-labs/fp-fma-drift-c17"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - IEEE-754
+  - floating-point non-associativity
+  - FMA contraction
+  - fp:fast
+  - ffast-math
+  - Q32.32 fixed-point
+  - ULP drift
+  - ISO C17
+  - reproducibility
