@@ -215,7 +215,7 @@ NOINLINE double dot_fp64_unroll4(const double *x, const double *y, size_t n) {
 }
 
 NOINLINE double dot_fp64_kahan(const double *x, const double *y, size_t n) {
-    volatile double c = 0.0; /* volatile prevents /fp:fast from optimizing away compensation */
+    volatile double c = 0.0; /* demonstrates that even volatile c fails to stop /fp:fast from destroying Kahan */
     double sum = 0.0;
     for (size_t i = 0; i < n; ++i) {
         double prod = x[i] * y[i];

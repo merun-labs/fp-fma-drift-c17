@@ -1,6 +1,6 @@
-# `fp-fma-drift-c17` — IEEE-754 Non-Associativity & FMA Contraction Drift (`ZND-07 v1.1`)
+# `fp-fma-drift-c17` — IEEE-754 Non-Associativity & FMA Contraction Drift (`ZND-07 v1.2`)
 
-Reproducible, zero-dependency ISO C17 forensic artifact accompanying **ZND-07 (`v1.1`, ACM/IEEE/USENIX empirical standard)**:
+Reproducible, zero-dependency ISO C17 forensic artifact accompanying **ZND-07 (`v1.2.0`, ACM/USENIX artifact evaluation guidelines)**:
 > *IEEE-754 Non-Associativity and FMA Contraction Drift Across Compilers and Optimization Flags*  
 > Author: **R. Morbeck** (Merun Labs, Brasília, DF, Brazil · ORCID [`0009-0009-8291-4263`](https://orcid.org/0009-0009-8291-4263))
 
