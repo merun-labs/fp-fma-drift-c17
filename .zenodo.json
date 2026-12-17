@@ -1,6 +1,6 @@
 {
   "title": "fp-fma-drift-c17: IEEE-754 Non-Associativity and FMA Contraction Drift Across Compilers (ZND-07)",
-  "description": "v1.1.0 (ACM/IEEE/USENIX empirical standard) zero-dependency ISO C17 artifact accompanying ZND-07. Quantifies IEEE-754 non-associativity, catastrophic FMA contraction cancellation (a*b + c), and ill-conditioned dot-product ULP drift across MSVC (/fp:precise, /fp:fast) and GCC (-ffp-contract=off, -mfma -ffp-contract=fast, -ffast-math) against a bit-exact int64_t Q32.32 reference, with paired ABBA throughput benchmarks, 95% bootstrap CIs (B=4000), exact Wilcoxon tests, and disassembly FMA counts.",
+  "description": "v1.2.0 (ACM/IEEE/USENIX empirical standard) zero-dependency ISO C17 artifact accompanying ZND-07. Quantifies IEEE-754 non-associativity, catastrophic FMA contraction cancellation (a*b + c), and ill-conditioned dot-product ULP drift across MSVC (/fp:precise, /fp:fast) and GCC (-ffp-contract=off, -mfma -ffp-contract=fast, -ffast-math) against a bit-exact int64_t Q32.32 reference, with paired ABBA throughput benchmarks, 95% bootstrap CIs (B=4000), exact Wilcoxon tests, and disassembly FMA counts.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -23,5 +23,5 @@
     "reproducibility"
   ],
   "language": "eng",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
